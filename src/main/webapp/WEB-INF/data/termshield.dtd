@@ -1,0 +1,32 @@
+<!-- A combined document is used for DTD validation because XML IDREF values
+     are scoped to one document.  The application additionally checks the
+     quote's rateRef against rates.xml before it is persisted. -->
+<!ELEMENT ts:termshield (ts:rates, ts:quotes)>
+<!ELEMENT ts:rates (ts:rate*)>
+<!ELEMENT ts:rate EMPTY>
+<!ATTLIST ts:rates xmlns:ts CDATA #IMPLIED>
+<!ATTLIST ts:rate
+          id ID #REQUIRED
+          ageBracket CDATA #REQUIRED
+          gender (M|F) #REQUIRED
+          tobaccoUse (smoker|non-smoker) #REQUIRED
+          termYears (10|15|20|30) #REQUIRED
+          baseRate CDATA #REQUIRED>
+<!ELEMENT ts:quotes (ts:quote*)>
+<!ATTLIST ts:quotes xmlns:ts CDATA #IMPLIED>
+<!ELEMENT ts:quote (ts:age, ts:gender, ts:tobaccoUse, ts:coverageAmount,
+                     ts:termYears, ts:monthlyPremium, ts:annualPremium,
+                     ts:totalTermCost, ts:createdDate)>
+<!ATTLIST ts:quote
+          id ID #REQUIRED
+          username CDATA #REQUIRED
+          rateRef IDREF #REQUIRED>
+<!ELEMENT ts:age (#PCDATA)>
+<!ELEMENT ts:gender (#PCDATA)>
+<!ELEMENT ts:tobaccoUse (#PCDATA)>
+<!ELEMENT ts:coverageAmount (#PCDATA)>
+<!ELEMENT ts:termYears (#PCDATA)>
+<!ELEMENT ts:monthlyPremium (#PCDATA)>
+<!ELEMENT ts:annualPremium (#PCDATA)>
+<!ELEMENT ts:totalTermCost (#PCDATA)>
+<!ELEMENT ts:createdDate (#PCDATA)>

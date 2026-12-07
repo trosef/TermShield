@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ts:rates SYSTEM "termshield.dtd">
+<ts:rates xmlns:ts="http://termshield.example.com/ns/insurance">
+    <!-- Monthly base rate per $1,000 of coverage.  Rate IDs are stable audit keys. -->
+    <ts:rate id="R_18_29_M_NS_10" ageBracket="18-29" gender="M" tobaccoUse="non-smoker" termYears="10" baseRate="0.120"/>
+    <ts:rate id="R_18_29_M_NS_15" ageBracket="18-29" gender="M" tobaccoUse="non-smoker" termYears="15" baseRate="0.140"/>
+    <ts:rate id="R_18_29_M_NS_20" ageBracket="18-29" gender="M" tobaccoUse="non-smoker" termYears="20" baseRate="0.160"/>
+    <ts:rate id="R_18_29_M_NS_30" ageBracket="18-29" gender="M" tobaccoUse="non-smoker" termYears="30" baseRate="0.220"/>
+    <ts:rate id="R_18_29_F_NS_10" ageBracket="18-29" gender="F" tobaccoUse="non-smoker" termYears="10" baseRate="0.100"/>
+    <ts:rate id="R_18_29_F_NS_15" ageBracket="18-29" gender="F" tobaccoUse="non-smoker" termYears="15" baseRate="0.115"/>
+    <ts:rate id="R_18_29_F_NS_20" ageBracket="18-29" gender="F" tobaccoUse="non-smoker" termYears="20" baseRate="0.135"/>
+    <ts:rate id="R_18_29_F_NS_30" ageBracket="18-29" gender="F" tobaccoUse="non-smoker" termYears="30" baseRate="0.180"/>
+    <ts:rate id="R_18_29_M_S_10" ageBracket="18-29" gender="M" tobaccoUse="smoker" termYears="10" baseRate="0.216"/>
+    <ts:rate id="R_18_29_M_S_15" ageBracket="18-29" gender="M" tobaccoUse="smoker" termYears="15" baseRate="0.252"/>
+    <ts:rate id="R_18_29_M_S_20" ageBracket="18-29" gender="M" tobaccoUse="smoker" termYears="20" baseRate="0.288"/>
+    <ts:rate id="R_18_29_M_S_30" ageBracket="18-29" gender="M" tobaccoUse="smoker" termYears="30" baseRate="0.396"/>
+    <ts:rate id="R_18_29_F_S_10" ageBracket="18-29" gender="F" tobaccoUse="smoker" termYears="10" baseRate="0.180"/>
+    <ts:rate id="R_18_29_F_S_15" ageBracket="18-29" gender="F" tobaccoUse="smoker" termYears="15" baseRate="0.207"/>
+    <ts:rate id="R_18_29_F_S_20" ageBracket="18-29" gender="F" tobaccoUse="smoker" termYears="20" baseRate="0.243"/>
+    <ts:rate id="R_18_29_F_S_30" ageBracket="18-29" gender="F" tobaccoUse="smoker" termYears="30" baseRate="0.324"/>
+
+    <ts:rate id="R_30_39_M_NS_10" ageBracket="30-39" gender="M" tobaccoUse="non-smoker" termYears="10" baseRate="0.160"/>
+    <ts:rate id="R_30_39_M_NS_15" ageBracket="30-39" gender="M" tobaccoUse="non-smoker" termYears="15" baseRate="0.184"/>
+    <ts:rate id="R_30_39_M_NS_20" ageBracket="30-39" gender="M" tobaccoUse="non-smoker" termYears="20" baseRate="0.216"/>
+    <ts:rate id="R_30_39_M_NS_30" ageBracket="30-39" gender="M" tobaccoUse="non-smoker" termYears="30" baseRate="0.288"/>
+    <ts:rate id="R_30_39_F_NS_10" ageBracket="30-39" gender="F" tobaccoUse="non-smoker" termYears="10" baseRate="0.130"/>
+    <ts:rate id="R_30_39_F_NS_15" ageBracket="30-39" gender="F" tobaccoUse="non-smoker" termYears="15" baseRate="0.150"/>
+    <ts:rate id="R_30_39_F_NS_20" ageBracket="30-39" gender="F" tobaccoUse="non-smoker" termYears="20" baseRate="0.176"/>
+    <ts:rate id="R_30_39_F_NS_30" ageBracket="30-39" gender="F" tobaccoUse="non-smoker" termYears="30" baseRate="0.234"/>
+    <ts:rate id="R_30_39_M_S_10" ageBracket="30-39" gender="M" tobaccoUse="smoker" termYears="10" baseRate="0.288"/>
+    <ts:rate id="R_30_39_M_S_15" ageBracket="30-39" gender="M" tobaccoUse="smoker" termYears="15" baseRate="0.331"/>
+    <ts:rate id="R_30_39_M_S_20" ageBracket="30-39" gender="M" tobaccoUse="smoker" termYears="20" baseRate="0.389"/>
+    <ts:rate id="R_30_39_M_S_30" ageBracket="30-39" gender="M" tobaccoUse="smoker" termYears="30" baseRate="0.518"/>
+    <ts:rate id="R_30_39_F_S_10" ageBracket="30-39" gender="F" tobaccoUse="smoker" termYears="10" baseRate="0.234"/>
+    <ts:rate id="R_30_39_F_S_15" ageBracket="30-39" gender="F" tobaccoUse="smoker" termYears="15" baseRate="0.269"/>
+    <ts:rate id="R_30_39_F_S_20" ageBracket="30-39" gender="F" tobaccoUse="smoker" termYears="20" baseRate="0.317"/>
+    <ts:rate id="R_30_39_F_S_30" ageBracket="30-39" gender="F" tobaccoUse="smoker" termYears="30" baseRate="0.421"/>
+
+    <ts:rate id="R_40_49_M_NS_10" ageBracket="40-49" gender="M" tobaccoUse="non-smoker" termYears="10" baseRate="0.300"/>
+    <ts:rate id="R_40_49_M_NS_15" ageBracket="40-49" gender="M" tobaccoUse="non-smoker" termYears="15" baseRate="0.345"/>
+    <ts:rate id="R_40_49_M_NS_20" ageBracket="40-49" gender="M" tobaccoUse="non-smoker" termYears="20" baseRate="0.405"/>
+    <ts:rate id="R_40_49_M_NS_30" ageBracket="40-49" gender="M" tobaccoUse="non-smoker" termYears="30" baseRate="0.540"/>
+    <ts:rate id="R_40_49_F_NS_10" ageBracket="40-49" gender="F" tobaccoUse="non-smoker" termYears="10" baseRate="0.240"/>
+    <ts:rate id="R_40_49_F_NS_15" ageBracket="40-49" gender="F" tobaccoUse="non-smoker" termYears="15" baseRate="0.276"/>
+    <ts:rate id="R_40_49_F_NS_20" ageBracket="40-49" gender="F" tobaccoUse="non-smoker" termYears="20" baseRate="0.324"/>
+    <ts:rate id="R_40_49_F_NS_30" ageBracket="40-49" gender="F" tobaccoUse="non-smoker" termYears="30" baseRate="0.432"/>
+    <ts:rate id="R_40_49_M_S_10" ageBracket="40-49" gender="M" tobaccoUse="smoker" termYears="10" baseRate="0.540"/>
+    <ts:rate id="R_40_49_M_S_15" ageBracket="40-49" gender="M" tobaccoUse="smoker" termYears="15" baseRate="0.621"/>
+    <ts:rate id="R_40_49_M_S_20" ageBracket="40-49" gender="M" tobaccoUse="smoker" termYears="20" baseRate="0.729"/>
+    <ts:rate id="R_40_49_M_S_30" ageBracket="40-49" gender="M" tobaccoUse="smoker" termYears="30" baseRate="0.972"/>
+    <ts:rate id="R_40_49_F_S_10" ageBracket="40-49" gender="F" tobaccoUse="smoker" termYears="10" baseRate="0.432"/>
+    <ts:rate id="R_40_49_F_S_15" ageBracket="40-49" gender="F" tobaccoUse="smoker" termYears="15" baseRate="0.497"/>
+    <ts:rate id="R_40_49_F_S_20" ageBracket="40-49" gender="F" tobaccoUse="smoker" termYears="20" baseRate="0.583"/>
+    <ts:rate id="R_40_49_F_S_30" ageBracket="40-49" gender="F" tobaccoUse="smoker" termYears="30" baseRate="0.778"/>
+
+    <ts:rate id="R_50_59_M_NS_10" ageBracket="50-59" gender="M" tobaccoUse="non-smoker" termYears="10" baseRate="0.650"/>
+    <ts:rate id="R_50_59_M_NS_15" ageBracket="50-59" gender="M" tobaccoUse="non-smoker" termYears="15" baseRate="0.748"/>
+    <ts:rate id="R_50_59_M_NS_20" ageBracket="50-59" gender="M" tobaccoUse="non-smoker" termYears="20" baseRate="0.878"/>
+    <ts:rate id="R_50_59_M_NS_30" ageBracket="50-59" gender="M" tobaccoUse="non-smoker" termYears="30" baseRate="1.170"/>
+    <ts:rate id="R_50_59_F_NS_10" ageBracket="50-59" gender="F" tobaccoUse="non-smoker" termYears="10" baseRate="0.500"/>
+    <ts:rate id="R_50_59_F_NS_15" ageBracket="50-59" gender="F" tobaccoUse="non-smoker" termYears="15" baseRate="0.575"/>
+    <ts:rate id="R_50_59_F_NS_20" ageBracket="50-59" gender="F" tobaccoUse="non-smoker" termYears="20" baseRate="0.675"/>
+    <ts:rate id="R_50_59_F_NS_30" ageBracket="50-59" gender="F" tobaccoUse="non-smoker" termYears="30" baseRate="0.900"/>
+    <ts:rate id="R_50_59_M_S_10" ageBracket="50-59" gender="M" tobaccoUse="smoker" termYears="10" baseRate="1.170"/>
+    <ts:rate id="R_50_59_M_S_15" ageBracket="50-59" gender="M" tobaccoUse="smoker" termYears="15" baseRate="1.346"/>
+    <ts:rate id="R_50_59_M_S_20" ageBracket="50-59" gender="M" tobaccoUse="smoker" termYears="20" baseRate="1.580"/>
+    <ts:rate id="R_50_59_M_S_30" ageBracket="50-59" gender="M" tobaccoUse="smoker" termYears="30" baseRate="2.106"/>
+    <ts:rate id="R_50_59_F_S_10" ageBracket="50-59" gender="F" tobaccoUse="smoker" termYears="10" baseRate="0.900"/>
+    <ts:rate id="R_50_59_F_S_15" ageBracket="50-59" gender="F" tobaccoUse="smoker" termYears="15" baseRate="1.035"/>
+    <ts:rate id="R_50_59_F_S_20" ageBracket="50-59" gender="F" tobaccoUse="smoker" termYears="20" baseRate="1.215"/>
+    <ts:rate id="R_50_59_F_S_30" ageBracket="50-59" gender="F" tobaccoUse="smoker" termYears="30" baseRate="1.620"/>
+
+    <ts:rate id="R_60_65_M_NS_10" ageBracket="60-65" gender="M" tobaccoUse="non-smoker" termYears="10" baseRate="1.300"/>
+    <ts:rate id="R_60_65_M_NS_15" ageBracket="60-65" gender="M" tobaccoUse="non-smoker" termYears="15" baseRate="1.495"/>
+    <ts:rate id="R_60_65_M_NS_20" ageBracket="60-65" gender="M" tobaccoUse="non-smoker" termYears="20" baseRate="1.755"/>
+    <ts:rate id="R_60_65_M_NS_30" ageBracket="60-65" gender="M" tobaccoUse="non-smoker" termYears="30" baseRate="2.340"/>
+    <ts:rate id="R_60_65_F_NS_10" ageBracket="60-65" gender="F" tobaccoUse="non-smoker" termYears="10" baseRate="0.980"/>
+    <ts:rate id="R_60_65_F_NS_15" ageBracket="60-65" gender="F" tobaccoUse="non-smoker" termYears="15" baseRate="1.127"/>
+    <ts:rate id="R_60_65_F_NS_20" ageBracket="60-65" gender="F" tobaccoUse="non-smoker" termYears="20" baseRate="1.323"/>
+    <ts:rate id="R_60_65_F_NS_30" ageBracket="60-65" gender="F" tobaccoUse="non-smoker" termYears="30" baseRate="1.764"/>
+    <ts:rate id="R_60_65_M_S_10" ageBracket="60-65" gender="M" tobaccoUse="smoker" termYears="10" baseRate="2.340"/>
+    <ts:rate id="R_60_65_M_S_15" ageBracket="60-65" gender="M" tobaccoUse="smoker" termYears="15" baseRate="2.691"/>
+    <ts:rate id="R_60_65_M_S_20" ageBracket="60-65" gender="M" tobaccoUse="smoker" termYears="20" baseRate="3.159"/>
+    <ts:rate id="R_60_65_M_S_30" ageBracket="60-65" gender="M" tobaccoUse="smoker" termYears="30" baseRate="4.212"/>
+    <ts:rate id="R_60_65_F_S_10" ageBracket="60-65" gender="F" tobaccoUse="smoker" termYears="10" baseRate="1.764"/>
+    <ts:rate id="R_60_65_F_S_15" ageBracket="60-65" gender="F" tobaccoUse="smoker" termYears="15" baseRate="2.029"/>
+    <ts:rate id="R_60_65_F_S_20" ageBracket="60-65" gender="F" tobaccoUse="smoker" termYears="20" baseRate="2.381"/>
+    <ts:rate id="R_60_65_F_S_30" ageBracket="60-65" gender="F" tobaccoUse="smoker" termYears="30" baseRate="3.175"/>
+</ts:rates>

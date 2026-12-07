@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           targetNamespace="http://termshield.example.com/ns/insurance"
+           xmlns:ts="http://termshield.example.com/ns/insurance"
+           elementFormDefault="qualified"
+           attributeFormDefault="unqualified">
+
+    <xs:simpleType name="ageType">
+        <xs:restriction base="xs:integer">
+            <xs:minInclusive value="18"/>
+            <xs:maxInclusive value="65"/>
+        </xs:restriction>
+    </xs:simpleType>
+    <xs:simpleType name="coverageAmountType">
+        <xs:restriction base="xs:decimal">
+            <xs:minInclusive value="100000"/>
+            <xs:maxInclusive value="2000000"/>
+        </xs:restriction>
+    </xs:simpleType>
+    <xs:simpleType name="termYearsType">
+        <xs:restriction base="xs:integer">
+            <xs:enumeration value="10"/>
+            <xs:enumeration value="15"/>
+            <xs:enumeration value="20"/>
+            <xs:enumeration value="30"/>
+        </xs:restriction>
+    </xs:simpleType>
+    <xs:simpleType name="tobaccoUseType">
+        <xs:restriction base="xs:string">
+            <xs:enumeration value="smoker"/>
+            <xs:enumeration value="non-smoker"/>
+        </xs:restriction>
+    </xs:simpleType>
+    <xs:simpleType name="genderType">
+        <xs:restriction base="xs:string">
+            <xs:enumeration value="M"/>
+            <xs:enumeration value="F"/>
+        </xs:restriction>
+    </xs:simpleType>
+    <xs:simpleType name="ageBracketType">
+        <xs:restriction base="xs:string">
+            <xs:enumeration value="18-29"/>
+            <xs:enumeration value="30-39"/>
+            <xs:enumeration value="40-49"/>
+            <xs:enumeration value="50-59"/>
+            <xs:enumeration value="60-65"/>
+        </xs:restriction>
+    </xs:simpleType>
+    <xs:complexType name="rateType">
+        <xs:attribute name="id" type="xs:ID" use="required"/>
+        <xs:attribute name="ageBracket" type="ts:ageBracketType" use="required"/>
+        <xs:attribute name="gender" type="ts:genderType" use="required"/>
+        <xs:attribute name="tobaccoUse" type="ts:tobaccoUseType" use="required"/>
+        <xs:attribute name="termYears" type="ts:termYearsType" use="required"/>
+        <xs:attribute name="baseRate" use="required">
+            <xs:simpleType><xs:restriction base="xs:decimal"><xs:minExclusive value="0"/></xs:restriction></xs:simpleType>
+        </xs:attribute>
+    </xs:complexType>
+    <xs:complexType name="ratesType">
+        <xs:sequence><xs:element name="rate" type="ts:rateType" minOccurs="1" maxOccurs="unbounded"/></xs:sequence>
+    </xs:complexType>
+    <xs:complexType name="quoteType">
+        <xs:sequence>
+            <xs:element name="age" type="ts:ageType"/>
+            <xs:element name="gender" type="ts:genderType"/>
+            <xs:element name="tobaccoUse" type="ts:tobaccoUseType"/>
+            <xs:element name="coverageAmount" type="ts:coverageAmountType"/>
+            <xs:element name="termYears" type="ts:termYearsType"/>
+            <xs:element name="monthlyPremium" type="xs:decimal"/>
+            <xs:element name="annualPremium" type="xs:decimal"/>
+            <xs:element name="totalTermCost" type="xs:decimal"/>
+            <xs:element name="createdDate" type="xs:dateTime"/>
+        </xs:sequence>
+        <xs:attribute name="id" type="xs:ID" use="required"/>
+        <xs:attribute name="username" type="xs:string" use="required"/>
+        <!-- IDREF is expressed in the DTD's combined validation document;
+             separate persisted documents use a string and are checked by DAO. -->
+        <xs:attribute name="rateRef" type="xs:string" use="required"/>
+    </xs:complexType>
+    <xs:complexType name="quotesType">
+        <xs:sequence><xs:element name="quote" type="ts:quoteType" minOccurs="0" maxOccurs="unbounded"/></xs:sequence>
+    </xs:complexType>
+    <xs:element name="rates" type="ts:ratesType"/>
+    <xs:element name="quotes" type="ts:quotesType"/>
+</xs:schema>

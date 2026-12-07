@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ts:users xmlns:ts="http://termshield.example.com/ns/insurance">
+    <!-- Demonstration account: demo / termshield -->
+    <ts:user username="demo" password="termshield"/>
+</ts:users>
